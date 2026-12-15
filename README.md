@@ -22,6 +22,17 @@ npm run build
 npm start
 ```
 
+## Checks
+
+```bash
+npm run lint       # ESLint, flat config in eslint.config.mjs
+npm run typecheck  # tsc --noEmit
+npm run build      # production build
+```
+
+CI runs all three on every push to `main` and on every pull request
+(`.github/workflows/ci.yml`).
+
 ## Structure
 
 ```

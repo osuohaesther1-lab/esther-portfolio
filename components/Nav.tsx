@@ -145,7 +145,7 @@ export default function Nav() {
       {open && (
         <div className="fixed inset-x-0 bottom-0 top-16 z-40 flex flex-col overflow-y-auto bg-paper px-5 pb-10 pt-6 md:top-[4.5rem] lg:hidden">
           <nav className="flex flex-col" aria-label="Mobile navigation">
-            {navLinks.map((link, i) => (
+            {navLinks.map((link) => (
               <a
                 key={link.id}
                 href={`#${link.id}`}
