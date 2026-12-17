@@ -151,7 +151,7 @@ export const moreProjects: MoreProject[] = [
     title: "KingsCode",
     kicker: "Open source · Contributor",
     summary:
-      "An open-source desktop app for working with AI coding agents. It runs agents like Claude Code, Codex and OpenCode on your own machine and gives you one place to chat with them, review their tool calls and approve what they do. I contribute to the project.",
+      "An open-source desktop app for working with AI coding agents. It runs agents like Claude Code, Codex and OpenCode on your own machine and gives you one place to chat with them, review their tool calls and approve what they do.",
     stack: ["TypeScript", "React", "Rust", "GitHub Actions"],
     href: "https://github.com/Derrickkoko1234/KingsCode",
     linkLabel: "View project",
