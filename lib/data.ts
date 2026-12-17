@@ -115,7 +115,6 @@ export type MoreProject = {
   stack: string[];
   href?: string;
   linkLabel?: string;
-  links?: { label: string; href: string }[];
 };
 
 export const moreProjects: MoreProject[] = [
@@ -152,12 +151,10 @@ export const moreProjects: MoreProject[] = [
     title: "KingsCode",
     kicker: "Open source · Contributor",
     summary:
-      "Two merged pull requests to an open-source desktop app for AI coding agents: removed a private internal UI audit checklist that had been committed by mistake and documented the Windows setup gotcha, then fixed two web unit tests that only passed on Unix line endings and a US-English locale.",
+      "An open-source desktop app for working with AI coding agents. It runs agents like Claude Code, Codex and OpenCode on your own machine and gives you one place to chat with them, review their tool calls and approve what they do. I contribute to the project.",
     stack: ["TypeScript", "React", "Rust", "GitHub Actions"],
-    links: [
-      { label: "PR #161", href: "https://github.com/Derrickkoko1234/KingsCode/pull/161" },
-      { label: "PR #175", href: "https://github.com/Derrickkoko1234/KingsCode/pull/175" },
-    ],
+    href: "https://github.com/Derrickkoko1234/KingsCode",
+    linkLabel: "View project",
   },
 ];
 
