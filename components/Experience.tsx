@@ -1,4 +1,5 @@
 import { timeline } from "@/lib/data";
+import { GraduationCapIcon, MapPinIcon } from "./Icons";
 
 export default function Experience() {
   return (
@@ -15,14 +16,31 @@ export default function Experience() {
               people can use.
             </p>
 
-            <div className="mt-8 rounded-2xl border border-line bg-paper-2/40 p-5">
-              <p className="label text-[8.5px]">Education</p>
-              <p className="mt-3 text-[14px] font-medium tracking-[-0.01em] text-ink">B.Sc. Computer Science</p>
-              <p className="mt-1 text-[12.5px] leading-relaxed text-muted">
-                Nnamdi Azikiwe University
-                <br />
-                Awka, Nigeria
-              </p>
+            <div className="relative mt-8 overflow-hidden rounded-2xl border border-line bg-paper-2/50 p-5">
+              <div
+                className="pointer-events-none absolute -right-10 -top-10 h-28 w-28 rounded-full bg-accent-soft/70 blur-2xl"
+                aria-hidden="true"
+              />
+              <div className="relative">
+                <div className="flex items-center gap-2.5">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-accent-soft text-accent">
+                    <GraduationCapIcon className="h-4 w-4" />
+                  </span>
+                  <p className="label text-[8.5px]">Education</p>
+                </div>
+
+                <p className="display mt-4 text-[1.45rem] leading-[1.12] tracking-[-0.01em] text-ink">
+                  B.Sc. Computer Science
+                </p>
+
+                <div className="mt-4 flex items-start gap-2 border-t border-line pt-3.5">
+                  <MapPinIcon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent" />
+                  <p className="text-[12.5px] font-medium leading-snug tracking-[-0.005em] text-ink-2">
+                    Nnamdi Azikiwe University
+                    <span className="mt-0.5 block text-[11.5px] font-normal text-muted">Awka, Nigeria</span>
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
 

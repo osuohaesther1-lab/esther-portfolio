@@ -78,6 +78,22 @@ export function MapPinIcon({ className = "h-4 w-4", strokeWidth = 1.6 }: IconPro
   );
 }
 
+export function GraduationCapIcon({ className = "h-4 w-4", strokeWidth = 1.5 }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+      <path d="M2.5 9.5 12 5l9.5 4.5L12 14 2.5 9.5Z" stroke="currentColor" strokeWidth={strokeWidth} strokeLinejoin="round" />
+      <path
+        d="M6.5 11.6v4.1c0 1.5 2.5 2.8 5.5 2.8s5.5-1.3 5.5-2.8v-4.1"
+        stroke="currentColor"
+        strokeWidth={strokeWidth}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path d="M21.5 9.5v5.2" stroke="currentColor" strokeWidth={strokeWidth} strokeLinecap="round" />
+    </svg>
+  );
+}
+
 export function DownloadIcon({ className = "h-4 w-4", strokeWidth = 1.6 }: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
