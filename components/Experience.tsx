@@ -23,10 +23,6 @@ export default function Experience() {
                 <br />
                 Awka, Nigeria
               </p>
-              <div className="mt-4 flex items-center justify-between border-t border-line pt-3">
-                <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-accent">Class of 2026</span>
-                <span className="label text-[8px]">Computer Science</span>
-              </div>
             </div>
           </div>
 
