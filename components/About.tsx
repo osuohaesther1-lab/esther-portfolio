@@ -17,14 +17,11 @@ export default function About() {
                 className="block h-auto w-full"
                 loading="lazy"
               />
-              <div className="flex items-center justify-between gap-3 border-t border-line bg-paper px-3.5 py-3">
+              <div className="border-t border-line bg-paper px-3.5 py-3">
                 <div className="min-w-0">
                   <p className="font-mono text-[8px] uppercase tracking-[0.18em] text-muted">Nnamdi Azikiwe University</p>
                   <p className="mt-1 truncate text-[11.5px] text-ink">Department of Computer Science</p>
                 </div>
-                <span className="shrink-0 rounded-full border border-line px-2 py-0.5 font-mono text-[8px] uppercase tracking-[0.12em] text-muted">
-                  &apos;26
-                </span>
               </div>
             </div>
             <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
