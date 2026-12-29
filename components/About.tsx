@@ -34,7 +34,7 @@ export default function About() {
           </div>
 
           <div className="lg:col-span-7" data-reveal>
-            <p className="label">02 / About</p>
+            <p className="label">03 / About</p>
             <h2 className="display mt-4 text-[clamp(2.7rem,5.4vw,4.3rem)] tracking-[-0.025em]">
               Designer&apos;s eye.
               <br />

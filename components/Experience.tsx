@@ -1,5 +1,4 @@
 import { timeline } from "@/lib/data";
-import { GraduationCapIcon, MapPinIcon } from "./Icons";
 
 export default function Experience() {
   return (
@@ -7,7 +6,7 @@ export default function Experience() {
       <div className="mx-auto max-w-[1240px] px-5 md:px-8">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4" data-reveal>
-            <p className="label">03 / Experience</p>
+            <p className="label">04 / Experience</p>
             <h2 className="display mt-4 text-[clamp(2.6rem,4.8vw,3.9rem)] tracking-[-0.025em]">
               A track record of shipping.
             </h2>
@@ -15,33 +14,6 @@ export default function Experience() {
               Independent products, team contributions, and client design work, each taken from an idea to something
               people can use.
             </p>
-
-            <div className="relative mt-8 overflow-hidden rounded-2xl border border-line bg-paper-2/50 p-5">
-              <div
-                className="pointer-events-none absolute -right-10 -top-10 h-28 w-28 rounded-full bg-accent-soft/70 blur-2xl"
-                aria-hidden="true"
-              />
-              <div className="relative">
-                <div className="flex items-center gap-2.5">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-accent-soft text-accent">
-                    <GraduationCapIcon className="h-4 w-4" />
-                  </span>
-                  <p className="label text-[8.5px]">Education</p>
-                </div>
-
-                <p className="display mt-4 text-[1.45rem] leading-[1.12] tracking-[-0.01em] text-ink">
-                  B.Sc. Computer Science
-                </p>
-
-                <div className="mt-4 flex items-start gap-2 border-t border-line pt-3.5">
-                  <MapPinIcon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent" />
-                  <p className="text-[12.5px] font-medium leading-snug tracking-[-0.005em] text-ink-2">
-                    Nnamdi Azikiwe University
-                    <span className="mt-0.5 block text-[11.5px] font-normal text-muted">Awka, Nigeria</span>
-                  </p>
-                </div>
-              </div>
-            </div>
           </div>
 
           <div className="lg:col-span-8">

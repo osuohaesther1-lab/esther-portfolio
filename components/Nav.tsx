@@ -89,13 +89,13 @@ export default function Nav() {
             <a
               key={link.id}
               href={`#${link.id}`}
-              className={`relative rounded-full px-3.5 py-2 font-mono text-[10.5px] uppercase tracking-[0.16em] transition-colors ${
+              className={`relative rounded-full px-3 py-2 font-mono text-[10.5px] uppercase tracking-[0.16em] transition-colors ${
                 active === link.id ? "text-ink" : "text-muted hover:text-ink"
               }`}
             >
               {link.label}
               {active === link.id && (
-                <span className="absolute inset-x-3.5 -bottom-px h-px bg-accent" aria-hidden="true" />
+                <span className="absolute inset-x-3 -bottom-px h-px bg-accent" aria-hidden="true" />
               )}
             </a>
           ))}

@@ -8,7 +8,7 @@ export default function Work() {
       <div className="mx-auto max-w-[1240px] px-5 md:px-8">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between" data-reveal>
           <div>
-            <p className="label">01 / Selected Work</p>
+            <p className="label">02 / Selected Work</p>
             <h2 className="display mt-4 text-[clamp(2.8rem,6.2vw,5rem)] tracking-[-0.025em]">Built to ship.</h2>
           </div>
           <p className="max-w-[22rem] text-pretty text-[14px] leading-relaxed text-muted md:pb-2">

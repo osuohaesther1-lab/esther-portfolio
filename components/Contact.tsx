@@ -23,7 +23,7 @@ export default function Contact() {
       />
 
       <div className="relative mx-auto max-w-[1240px] px-5 pb-8 pt-20 md:px-8 md:pt-28">
-        <p className="label text-paper/40">05 / Contact</p>
+        <p className="label text-paper/40">06 / Contact</p>
 
         <div className="mt-6 grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-8">

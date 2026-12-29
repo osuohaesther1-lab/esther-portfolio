@@ -16,11 +16,12 @@ export const site = {
 };
 
 export const navLinks = [
-  { id: "work", label: "Work", index: "01" },
-  { id: "about", label: "About", index: "02" },
-  { id: "experience", label: "Experience", index: "03" },
-  { id: "toolkit", label: "Toolkit", index: "04" },
-  { id: "contact", label: "Contact", index: "05" },
+  { id: "education", label: "Education", index: "01" },
+  { id: "work", label: "Work", index: "02" },
+  { id: "about", label: "About", index: "03" },
+  { id: "experience", label: "Experience", index: "04" },
+  { id: "toolkit", label: "Toolkit", index: "05" },
+  { id: "contact", label: "Contact", index: "06" },
 ];
 
 export const marquee = [

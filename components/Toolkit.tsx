@@ -14,7 +14,7 @@ export default function Toolkit() {
       <div className="mx-auto max-w-[1240px] px-5 md:px-8">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between" data-reveal>
           <div>
-            <p className="label">04 / Toolkit</p>
+            <p className="label">05 / Toolkit</p>
             <h2 className="display mt-4 text-[clamp(2.7rem,5.4vw,4.3rem)] tracking-[-0.025em]">
               Tools are <span className="display-italic">a means.</span>
             </h2>
